@@ -11,3 +11,15 @@ This completes the backup portion only.
 The backup file is now in a location that is not on a production server or development server. 
 
 ## Restoration of Production 
+
+## Creating New Sandbox
+Now that you have the latest Production backup completed, use this process to create a new Sandbox development environment.
+
+1. SFTP the latest production backup file and the kickstart.php file to the root of the sandbox.
+1. Go to the sandbox special URL that includes the kickstart.php file.
+
+
+
+
+
+
